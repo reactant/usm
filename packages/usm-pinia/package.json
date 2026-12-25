@@ -63,7 +63,7 @@
     "build": "pnpm -w exec tsdown --filter usm-pinia"
   },
   "dependencies": {
-    "pinia": "^4.1.0"
+    "pinia": "^4.1.1"
   },
   "devDependencies": {
     "@vue/devtools-api": "^8.2.1",
