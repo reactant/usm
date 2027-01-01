@@ -230,8 +230,8 @@ importers:
   packages/usm-mobx:
     dependencies:
       mobx:
-        specifier: ^7.1.7
-        version: 7.1.7
+        specifier: ^7.1.11
+        version: 7.1.11
 
   packages/usm-pinia:
     dependencies:
@@ -1106,6 +1106,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1266,8 +1267,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  mobx@7.1.7:
-    resolution: {integrity: sha512-fzFPm0u0xHxrAyjFsjfA/a99JgyvLh8R/bnTe7uD37cwbO5O7OUrv/e6Q4rlYdBGCf3rR/pVvh1OVMPF10ghng==}
+  mobx@7.1.11:
+    resolution: {integrity: sha512-ts5uzDveff3wxkt24U0qfOcLMLAf+VJC+srrock5ByI4y6TMZJDKoearpCzquMRWIhm/mraLF7Dbm15N6x1wgg==}
 
   mri@1.2.0:
     resolution: {integrity: sha512-tzzskb3bG8LvYGFF/mDTpq3jpI6Q9wc3LEmBaghu+DdCssd1FakN7Bc0hVNmEyGq1bq3RgfkCb3cmQLpNPOroA==}
@@ -2320,7 +2321,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  mobx@7.1.7: {}
+  mobx@7.1.11: {}
 
   mri@1.2.0: {}
 
