@@ -62,7 +62,7 @@
     "build": "pnpm -w exec tsdown --filter usm"
   },
   "dependencies": {
-    "mutative": "^2.0.2"
+    "mutative": "^2.1.0"
   },
   "engines": {
     "node": ">=14.0"

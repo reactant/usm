@@ -63,7 +63,7 @@
     "build": "pnpm -w exec tsdown --filter usm-redux"
   },
   "dependencies": {
-    "mutative": "^2.0.2",
+    "mutative": "^2.1.0",
     "redux": "^5.0.1"
   },
   "engines": {

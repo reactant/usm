@@ -224,8 +224,8 @@ importers:
   packages/usm:
     dependencies:
       mutative:
-        specifier: ^2.0.2
-        version: 2.0.2
+        specifier: ^2.1.0
+        version: 2.1.0
 
   packages/usm-mobx:
     dependencies:
@@ -249,8 +249,8 @@ importers:
   packages/usm-redux:
     dependencies:
       mutative:
-        specifier: ^2.0.2
-        version: 2.0.2
+        specifier: ^2.1.0
+        version: 2.1.0
       redux:
         specifier: ^5.0.1
         version: 5.0.1
@@ -1106,6 +1106,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1273,8 +1274,8 @@ packages:
     resolution: {integrity: sha512-tzzskb3bG8LvYGFF/mDTpq3jpI6Q9wc3LEmBaghu+DdCssd1FakN7Bc0hVNmEyGq1bq3RgfkCb3cmQLpNPOroA==}
     engines: {node: '>=4'}
 
-  mutative@2.0.2:
-    resolution: {integrity: sha512-9mlCkp5FQ6eZ5LuKWVEgcrfhcm5P13jqPebLimb2OKGoziBOUzes8D3spqZ4WIOugAv9ZQMDNwh0LBueVGoYEg==}
+  mutative@2.1.0:
+    resolution: {integrity: sha512-UKVpB5C7k4J0GBKl95VJAzgUpsjyLu/9N1v0e2flF6TKjDswQOJY2bIW5NAMxrb5x338wMYsixYblbQFy83zew==}
     engines: {node: '>=14.0'}
 
   nanoid@3.3.20:
@@ -2324,7 +2325,7 @@ snapshots:
 
   mri@1.2.0: {}
 
-  mutative@2.0.2: {}
+  mutative@2.1.0: {}
 
   nanoid@3.3.20: {}
 
